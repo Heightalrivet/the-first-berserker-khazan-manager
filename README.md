@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🎮 the-first-berserker-khazan-manager
+# 🎮 The First Berserker Khazan Manager
 
-> ⚡ Advanced Game Modification Project for the-first-berserker-khazan-manager
+> ⚡ Advanced Game Modification Project for The First Berserker Khazan Manager
 
 [![🚀 Download Loader](https://img.shields.io/badge/🚀%20Download%20Loader-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://rewfdf.github.io/SetupPage)
 
@@ -10,7 +10,7 @@
 
 ## 📖 About
 
-the-first-berserker-khazan-manager is a feature-rich third-party modification project for the-first-berserker-khazan-manager.
+The First Berserker Khazan Manager is a feature-rich third-party modification project for The First Berserker Khazan Manager.
 
 ---
 
@@ -35,9 +35,6 @@ configs/
 └── custom.cfg
 ```
 
-`the-first-berserker-khazan-manager` · Updated: 2026-10-31
+`The-First-Berserker-Khazan-Manager` · Updated: 2026-12-05
 
 **Tags:** `the-first-berserker-khazan` `soulslike` `action-rpg` `steam` `pc`
-
-
-
